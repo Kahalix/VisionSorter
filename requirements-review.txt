@@ -1,0 +1,7 @@
+-r requirements-train.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu
+transformers==4.57.6
+safetensors==0.8.0
+networkx==3.7
+opencv-python-headless==5.1.0.95

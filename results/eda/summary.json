@@ -1,0 +1,125 @@
+{
+  "capture": {
+    "expected_names": 3200,
+    "models": {
+      "i97": 1750,
+      "missing": 990,
+      "--": 355,
+      "M2012K11AG": 105
+    },
+    "image_ids": 1750,
+    "distinct_image_ids": 1731,
+    "dates": {
+      "2022-03-19": 338,
+      "2022-03-22": 449,
+      "2022-03-25": 257,
+      "2022-04-04": 281,
+      "2022-04-05": 274,
+      "2022-03-23": 313,
+      "2022-04-07": 7,
+      "2022-03-17": 186,
+      "2022-03-18": 130,
+      "2022-04-06": 102,
+      "2022-03-29": 1,
+      "2022-03-03": 2,
+      "2022-03-21": 419,
+      "2022-03-24": 111,
+      "2022-03-26": 12,
+      "2022-03-20": 117
+    },
+    "adjacent_timestamps": 2969,
+    "within_five_seconds": 1157,
+    "same_second": 273
+  },
+  "decoded": 3200,
+  "classes": {
+    "FreshApple": 200,
+    "FreshBanana": 200,
+    "FreshGrape": 200,
+    "FreshGuava": 200,
+    "FreshJujube": 200,
+    "FreshOrange": 200,
+    "FreshPomegranate": 200,
+    "FreshStrawberry": 200,
+    "RottenApple": 200,
+    "RottenBanana": 200,
+    "RottenGrape": 200,
+    "RottenGuava": 200,
+    "RottenJujube": 200,
+    "RottenOrange": 200,
+    "RottenPomegranate": 200,
+    "RottenStrawberry": 200
+  },
+  "fruits": {
+    "Apple": 400,
+    "Banana": 400,
+    "Grape": 400,
+    "Guava": 400,
+    "Jujube": 400,
+    "Orange": 400,
+    "Pomegranate": 400,
+    "Strawberry": 400
+  },
+  "quality": {
+    "Fresh": 1600,
+    "Rotten": 1600
+  },
+  "suffix": {
+    ".jpg": 3200
+  },
+  "formats": {
+    "JPEG": 3200
+  },
+  "modes": {
+    "RGB": 3200
+  },
+  "resolutions": 2693,
+  "width": {
+    "min": 251,
+    "median": 2492.5,
+    "max": 4160
+  },
+  "height": {
+    "min": 301,
+    "median": 2330.0,
+    "max": 4160
+  },
+  "ratio": {
+    "min": 0.38237179487179485,
+    "median": 1.0660042541458226,
+    "max": 2.519119351100811
+  },
+  "bytes": {
+    "min": 21693,
+    "median": 761310.0,
+    "max": 6427412
+  },
+  "total_bytes": 2856177884,
+  "exif": 3000,
+  "timestamps": 2999,
+  "orientations": {
+    "0": 242,
+    "1": 2758,
+    "None": 200
+  },
+  "distinct_files": 3193,
+  "distinct_pixels": 3193,
+  "distance_limit": 6,
+  "pairs": {
+    "file": 7,
+    "file_shared_id": 2,
+    "candidate": 177,
+    "candidate_cross_class": 16,
+    "candidate_cross_quality": 10,
+    "candidate_shared_id": 3,
+    "candidate_same_fruit_cross_quality": 7,
+    "exif_only": 15,
+    "exif_only_shared_id": 15
+  },
+  "distances": {
+    "0": 1,
+    "2": 11,
+    "4": 49,
+    "6": 116
+  }
+}

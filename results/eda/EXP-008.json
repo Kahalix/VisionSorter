@@ -1,0 +1,267 @@
+{
+  "id": "EXP-008",
+  "pilot": false,
+  "timings": {
+    "extraction_s": 134.2680522039882,
+    "images": 3200,
+    "matching_s": 201.11091487399244,
+    "comparisons": 638400,
+    "reused_batches": 8
+  },
+  "candidates": 4535,
+  "new": 4336,
+  "methods": {
+    "file": 7,
+    "mutual": 398,
+    "time": 2013,
+    "SIFT": 2683,
+    "candidate": 177,
+    "exif_only": 15
+  },
+  "controls": {
+    "FreshApple 66/67": {
+      "distance": 8,
+      "methods": [
+        "mutual",
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        84,
+        88,
+        0.25404
+      ]
+    },
+    "FreshApple 85/86": {
+      "distance": 10,
+      "methods": [
+        "mutual",
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        45,
+        87,
+        0.33881
+      ]
+    },
+    "FreshApple 37/42": {
+      "distance": 40,
+      "methods": [
+        "exif_only",
+        "time"
+      ],
+      "sift": null
+    },
+    "FreshApple 56/57": {
+      "distance": 38,
+      "methods": [],
+      "sift": null
+    },
+    "FreshApple 67/68": {
+      "distance": 28,
+      "methods": [],
+      "sift": null
+    },
+    "FreshApple 57/58": {
+      "distance": 26,
+      "methods": [
+        "time"
+      ],
+      "sift": [
+        7,
+        21,
+        0.00389
+      ]
+    },
+    "FreshApple 58/59": {
+      "distance": 28,
+      "methods": [
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        18,
+        34,
+        0.16363
+      ]
+    },
+    "FreshApple 59/60": {
+      "distance": 32,
+      "methods": [
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        16,
+        36,
+        0.07975
+      ]
+    },
+    "FreshApple 60/61": {
+      "distance": 22,
+      "methods": [
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        37,
+        49,
+        0.21013
+      ]
+    },
+    "FreshApple 61/62": {
+      "distance": 16,
+      "methods": [
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        38,
+        66,
+        0.20439
+      ]
+    },
+    "FreshApple 62/63": {
+      "distance": 24,
+      "methods": [
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        21,
+        46,
+        0.12481
+      ]
+    },
+    "FreshApple 63/64": {
+      "distance": 26,
+      "methods": [
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        54,
+        75,
+        0.15508
+      ]
+    },
+    "FreshApple 64/65": {
+      "distance": 16,
+      "methods": [
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        48,
+        84,
+        0.05414
+      ]
+    },
+    "FreshApple 65/66": {
+      "distance": 26,
+      "methods": [
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        19,
+        28,
+        0.05573
+      ]
+    },
+    "RottenPomegranate 125/126": {
+      "distance": 0,
+      "methods": [
+        "candidate",
+        "mutual",
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        79,
+        80,
+        0.24308
+      ]
+    },
+    "FreshBanana 21/26": {
+      "distance": 2,
+      "methods": [
+        "candidate",
+        "mutual",
+        "SIFT"
+      ],
+      "sift": [
+        97,
+        101,
+        0.34
+      ]
+    },
+    "FreshOrange 163/58": {
+      "distance": 16,
+      "methods": [
+        "exif_only",
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        97,
+        98,
+        0.13808
+      ]
+    },
+    "FreshOrange 164/59": {
+      "distance": 26,
+      "methods": [
+        "exif_only",
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        95,
+        96,
+        0.19248
+      ]
+    },
+    "FreshOrange 165/60": {
+      "distance": 34,
+      "methods": [
+        "exif_only",
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        98,
+        99,
+        0.17583
+      ]
+    },
+    "FreshOrange 166/61": {
+      "distance": 4,
+      "methods": [
+        "candidate",
+        "mutual",
+        "time",
+        "SIFT"
+      ],
+      "sift": [
+        100,
+        100,
+        0.23932
+      ]
+    },
+    "RottenStrawberry 126/128": {
+      "distance": 32,
+      "methods": [
+        "exif_only",
+        "SIFT"
+      ],
+      "sift": [
+        72,
+        73,
+        0.21421
+      ]
+    }
+  },
+  "peak_rss_kib": 57628
+}
