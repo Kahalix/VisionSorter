@@ -1,0 +1,990 @@
+{
+  "id": "EXP-010",
+  "images": 3200,
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+  "batch": 4,
+  "threads": 4,
+  "load_s": 0.04874313600885216,
+  "full": {
+    "extract_s": 1090.6786195900058,
+    "cached": 97,
+    "cosine_s": 0.09950929199112579,
+    "controls": [
+      {
+        "pair": [
+          "FreshApple (66)",
+          "FreshApple (67)"
+        ],
+        "kind": "positive",
+        "cosine": 0.990562,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (85)",
+          "FreshApple (86)"
+        ],
+        "kind": "positive",
+        "cosine": 0.980369,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (37)",
+          "FreshApple (42)"
+        ],
+        "kind": "negative",
+        "cosine": 0.727653,
+        "ranks": [
+          51,
+          8
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (56)",
+          "FreshApple (57)"
+        ],
+        "kind": "negative",
+        "cosine": 0.661536,
+        "ranks": [
+          112,
+          254
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshApple (67)",
+          "FreshApple (68)"
+        ],
+        "kind": "negative",
+        "cosine": 0.681167,
+        "ranks": [
+          207,
+          84
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshApple (57)",
+          "FreshApple (58)"
+        ],
+        "kind": "series",
+        "cosine": 0.782103,
+        "ranks": [
+          88,
+          14
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshApple (58)",
+          "FreshApple (59)"
+        ],
+        "kind": "series",
+        "cosine": 0.793615,
+        "ranks": [
+          9,
+          110
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (59)",
+          "FreshApple (60)"
+        ],
+        "kind": "series",
+        "cosine": 0.883452,
+        "ranks": [
+          10,
+          4
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (60)",
+          "FreshApple (61)"
+        ],
+        "kind": "series",
+        "cosine": 0.881087,
+        "ranks": [
+          6,
+          23
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (61)",
+          "FreshApple (62)"
+        ],
+        "kind": "series",
+        "cosine": 0.983444,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (62)",
+          "FreshApple (63)"
+        ],
+        "kind": "series",
+        "cosine": 0.970245,
+        "ranks": [
+          3,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (63)",
+          "FreshApple (64)"
+        ],
+        "kind": "series",
+        "cosine": 0.965469,
+        "ranks": [
+          2,
+          3
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (64)",
+          "FreshApple (65)"
+        ],
+        "kind": "series",
+        "cosine": 0.978794,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (65)",
+          "FreshApple (66)"
+        ],
+        "kind": "series",
+        "cosine": 0.954691,
+        "ranks": [
+          3,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "RottenPomegranate (125)",
+          "RottenPomegranate (126)"
+        ],
+        "kind": "positive",
+        "cosine": 0.989688,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshBanana (21)",
+          "FreshBanana (26)"
+        ],
+        "kind": "positive",
+        "cosine": 0.998794,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (163)",
+          "FreshOrange (58)"
+        ],
+        "kind": "positive",
+        "cosine": 0.981163,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (164)",
+          "FreshOrange (59)"
+        ],
+        "kind": "positive",
+        "cosine": 0.954369,
+        "ranks": [
+          1,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (165)",
+          "FreshOrange (60)"
+        ],
+        "kind": "positive",
+        "cosine": 0.97933,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (166)",
+          "FreshOrange (61)"
+        ],
+        "kind": "positive",
+        "cosine": 0.999065,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "RottenStrawberry (126)",
+          "RottenStrawberry (128)"
+        ],
+        "kind": "positive",
+        "cosine": 0.830846,
+        "ranks": [
+          3,
+          4
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (76)",
+          "FreshApple (77)"
+        ],
+        "kind": "series",
+        "cosine": 0.867745,
+        "ranks": [
+          6,
+          4
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (77)",
+          "FreshApple (78)"
+        ],
+        "kind": "series",
+        "cosine": 0.862437,
+        "ranks": [
+          6,
+          9
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (78)",
+          "FreshApple (79)"
+        ],
+        "kind": "series",
+        "cosine": 0.893195,
+        "ranks": [
+          3,
+          5
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (79)",
+          "FreshApple (80)"
+        ],
+        "kind": "series",
+        "cosine": 0.94502,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (80)",
+          "FreshApple (81)"
+        ],
+        "kind": "series",
+        "cosine": 0.94099,
+        "ranks": [
+          2,
+          5
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (81)",
+          "FreshApple (82)"
+        ],
+        "kind": "series",
+        "cosine": 0.94861,
+        "ranks": [
+          4,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (82)",
+          "FreshApple (83)"
+        ],
+        "kind": "series",
+        "cosine": 0.944925,
+        "ranks": [
+          2,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (83)",
+          "FreshApple (84)"
+        ],
+        "kind": "series",
+        "cosine": 0.907653,
+        "ranks": [
+          6,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (84)",
+          "FreshApple (85)"
+        ],
+        "kind": "series",
+        "cosine": 0.885605,
+        "ranks": [
+          6,
+          15
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (196)",
+          "FreshOrange (23)"
+        ],
+        "kind": "positive",
+        "cosine": 0.993352,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshStrawberry (1)",
+          "FreshStrawberry (48)"
+        ],
+        "kind": "positive",
+        "cosine": 0.99431,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "RottenBanana (134)",
+          "RottenBanana (75)"
+        ],
+        "kind": "positive",
+        "cosine": 0.929395,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshJujube (18)",
+          "RottenPomegranate (41)"
+        ],
+        "kind": "negative",
+        "cosine": 0.3484,
+        "ranks": [
+          1680,
+          958
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshBanana (6)",
+          "RottenBanana (105)"
+        ],
+        "kind": "negative",
+        "cosine": 0.70112,
+        "ranks": [
+          237,
+          273
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshJujube (107)",
+          "RottenJujube (48)"
+        ],
+        "kind": "negative",
+        "cosine": 0.394773,
+        "ranks": [
+          1222,
+          615
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshJujube (14)",
+          "RottenJujube (103)"
+        ],
+        "kind": "negative",
+        "cosine": 0.673786,
+        "ranks": [
+          168,
+          140
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshJujube (3)",
+          "RottenJujube (98)"
+        ],
+        "kind": "negative",
+        "cosine": 0.617806,
+        "ranks": [
+          233,
+          115
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshJujube (33)",
+          "RottenJujube (91)"
+        ],
+        "kind": "negative",
+        "cosine": 0.614614,
+        "ranks": [
+          221,
+          191
+        ],
+        "top10": false
+      }
+    ]
+  },
+  "retrieval": {
+    "mutual": 847,
+    "fruit_mutual": 847,
+    "new": 310,
+    "common": 537,
+    "common_sift": 377,
+    "distant_new": 37,
+    "priorities": {
+      "joint": 877,
+      "time": 1525,
+      "other": 1706,
+      "new": 308,
+      "strong": 290,
+      "bridge": 93,
+      "cross": 39,
+      "copy": 7
+    },
+    "audit": {
+      "new": 24,
+      "previous": 24,
+      "outside": 24
+    },
+    "components": 382,
+    "bridges": 561,
+    "inner_bridges": 93,
+    "articulation": 264,
+    "largest": [
+      {
+        "classes": {
+          "RottenBanana": 88
+        },
+        "size": 88,
+        "bridges": 24,
+        "articulation": 27,
+        "strong_sizes": [
+          18,
+          12,
+          7,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "examples": [
+          {
+            "pair": [
+              "RottenBanana (100)",
+              "RottenBanana (55)"
+            ],
+            "sides": [
+              33,
+              55
+            ],
+            "inliers": 7
+          },
+          {
+            "pair": [
+              "RottenBanana (155)",
+              "RottenBanana (47)"
+            ],
+            "sides": [
+              23,
+              65
+            ],
+            "inliers": 6
+          },
+          {
+            "pair": [
+              "RottenBanana (10)",
+              "RottenBanana (47)"
+            ],
+            "sides": [
+              22,
+              66
+            ],
+            "inliers": 6
+          },
+          {
+            "pair": [
+              "RottenBanana (118)",
+              "RottenBanana (38)"
+            ],
+            "sides": [
+              14,
+              74
+            ],
+            "inliers": 18
+          },
+          {
+            "pair": [
+              "RottenBanana (148)",
+              "RottenBanana (38)"
+            ],
+            "sides": [
+              13,
+              75
+            ],
+            "inliers": 9
+          }
+        ]
+      },
+      {
+        "classes": {
+          "RottenApple": 78
+        },
+        "size": 78,
+        "bridges": 16,
+        "articulation": 20,
+        "strong_sizes": [
+          31,
+          12,
+          5,
+          4,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "examples": [
+          {
+            "pair": [
+              "RottenApple (120)",
+              "RottenApple (122)"
+            ],
+            "sides": [
+              21,
+              57
+            ],
+            "inliers": 5
+          },
+          {
+            "pair": [
+              "RottenApple (144)",
+              "RottenApple (154)"
+            ],
+            "sides": [
+              15,
+              63
+            ],
+            "inliers": 16
+          },
+          {
+            "pair": [
+              "RottenApple (143)",
+              "RottenApple (168)"
+            ],
+            "sides": [
+              14,
+              64
+            ],
+            "inliers": 18
+          },
+          {
+            "pair": [
+              "RottenApple (118)",
+              "RottenApple (186)"
+            ],
+            "sides": [
+              14,
+              64
+            ],
+            "inliers": 6
+          },
+          {
+            "pair": [
+              "RottenApple (178)",
+              "RottenApple (180)"
+            ],
+            "sides": [
+              3,
+              75
+            ],
+            "inliers": 7
+          }
+        ]
+      },
+      {
+        "classes": {
+          "RottenStrawberry": 71
+        },
+        "size": 71,
+        "bridges": 5,
+        "articulation": 5,
+        "strong_sizes": [
+          42,
+          9,
+          6,
+          4,
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "examples": [
+          {
+            "pair": [
+              "RottenStrawberry (54)",
+              "RottenStrawberry (56)"
+            ],
+            "sides": [
+              4,
+              67
+            ],
+            "inliers": 9
+          },
+          {
+            "pair": [
+              "RottenStrawberry (51)",
+              "RottenStrawberry (56)"
+            ],
+            "sides": [
+              3,
+              68
+            ],
+            "inliers": 7
+          },
+          {
+            "pair": [
+              "RottenStrawberry (137)",
+              "RottenStrawberry (138)"
+            ],
+            "sides": [
+              3,
+              68
+            ],
+            "inliers": 6
+          },
+          {
+            "pair": [
+              "RottenStrawberry (51)",
+              "RottenStrawberry (55)"
+            ],
+            "sides": [
+              1,
+              70
+            ],
+            "inliers": 17
+          },
+          {
+            "pair": [
+              "RottenStrawberry (51)",
+              "RottenStrawberry (53)"
+            ],
+            "sides": [
+              1,
+              70
+            ],
+            "inliers": 14
+          }
+        ]
+      },
+      {
+        "classes": {
+          "FreshBanana": 52
+        },
+        "size": 52,
+        "bridges": 9,
+        "articulation": 9,
+        "strong_sizes": [
+          12,
+          8,
+          5,
+          5,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "examples": [
+          {
+            "pair": [
+              "FreshBanana (163)",
+              "FreshBanana (170)"
+            ],
+            "sides": [
+              7,
+              45
+            ],
+            "inliers": 7
+          },
+          {
+            "pair": [
+              "FreshBanana (134)",
+              "FreshBanana (76)"
+            ],
+            "sides": [
+              5,
+              47
+            ],
+            "inliers": 8
+          },
+          {
+            "pair": [
+              "FreshBanana (134)",
+              "FreshBanana (137)"
+            ],
+            "sides": [
+              4,
+              48
+            ],
+            "inliers": 19
+          },
+          {
+            "pair": [
+              "FreshBanana (135)",
+              "FreshBanana (137)"
+            ],
+            "sides": [
+              2,
+              50
+            ],
+            "inliers": 13
+          },
+          {
+            "pair": [
+              "FreshBanana (178)",
+              "FreshBanana (64)"
+            ],
+            "sides": [
+              1,
+              51
+            ],
+            "inliers": 4
+          }
+        ]
+      },
+      {
+        "classes": {
+          "RottenJujube": 31
+        },
+        "size": 31,
+        "bridges": 1,
+        "articulation": 1,
+        "strong_sizes": [
+          20,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "examples": [
+          {
+            "pair": [
+              "RottenJujube (113)",
+              "RottenJujube (51)"
+            ],
+            "sides": [
+              1,
+              30
+            ],
+            "inliers": 9
+          }
+        ]
+      }
+    ],
+    "quantile_levels": [
+      0.05,
+      0.5,
+      0.95,
+      0.99
+    ],
+    "same_class": {
+      "pairs": 318400,
+      "quantiles": [
+        0.43214,
+        0.710045,
+        0.889221,
+        0.933886
+      ]
+    },
+    "cross_class": {
+      "pairs": 4800000,
+      "quantiles": [
+        0.045824,
+        0.198876,
+        0.540275,
+        0.715174
+      ]
+    },
+    "opposite_quality_same_fruit": {
+      "pairs": 320000,
+      "quantiles": [
+        0.28872,
+        0.54313,
+        0.786267,
+        0.843361
+      ]
+    },
+    "ranking_and_graph_s": 2.1225718569912715
+  },
+  "peak_rss_kib": 1588144
+}

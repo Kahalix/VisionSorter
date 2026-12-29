@@ -1,0 +1,53 @@
+{
+  "id": "EXP-021",
+  "split_id": "6c72cd15de71dc0a4bbff6c37ac8ff8e2f49352daa4a438da063d65cfd37c81f",
+  "prediction": "FreshApple",
+  "class_order": [
+    "FreshApple",
+    "FreshBanana",
+    "FreshGrape",
+    "FreshGuava",
+    "FreshJujube",
+    "FreshOrange",
+    "FreshPomegranate",
+    "FreshStrawberry",
+    "RottenApple",
+    "RottenBanana",
+    "RottenGrape",
+    "RottenGuava",
+    "RottenJujube",
+    "RottenOrange",
+    "RottenPomegranate",
+    "RottenStrawberry"
+  ],
+  "train_counts": {
+    "FreshApple": 140,
+    "FreshBanana": 140,
+    "FreshGrape": 140,
+    "FreshGuava": 140,
+    "FreshJujube": 140,
+    "FreshOrange": 135,
+    "FreshPomegranate": 140,
+    "FreshStrawberry": 140,
+    "RottenApple": 140,
+    "RottenBanana": 140,
+    "RottenGrape": 140,
+    "RottenGuava": 140,
+    "RottenJujube": 140,
+    "RottenOrange": 140,
+    "RottenPomegranate": 140,
+    "RottenStrawberry": 140
+  },
+  "validation": {
+    "samples": 479,
+    "correct": 30,
+    "accuracy": 0.06263048016701461,
+    "macro_f1": 0.0073673870333988214
+  },
+  "test": {
+    "samples": 479,
+    "correct": 30,
+    "accuracy": 0.06263048016701461,
+    "macro_f1": 0.0073673870333988214
+  }
+}

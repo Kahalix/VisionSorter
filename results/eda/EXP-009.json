@@ -1,0 +1,1038 @@
+{
+  "id": "EXP-009",
+  "images": 90,
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+  "batch": 4,
+  "threads": 4,
+  "load_s": 0.15307278800173663,
+  "crop": {
+    "extract_s": 43.79980650500511,
+    "cached": 0,
+    "cosine_s": 0.00036771099257748574,
+    "controls": [
+      {
+        "pair": [
+          "FreshApple (66)",
+          "FreshApple (67)"
+        ],
+        "kind": "positive",
+        "cosine": 0.990261,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (85)",
+          "FreshApple (86)"
+        ],
+        "kind": "positive",
+        "cosine": 0.983344,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (37)",
+          "FreshApple (42)"
+        ],
+        "kind": "negative",
+        "cosine": 0.618441,
+        "ranks": [
+          27,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (56)",
+          "FreshApple (57)"
+        ],
+        "kind": "negative",
+        "cosine": 0.673118,
+        "ranks": [
+          24,
+          27
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshApple (67)",
+          "FreshApple (68)"
+        ],
+        "kind": "negative",
+        "cosine": 0.725984,
+        "ranks": [
+          26,
+          23
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshApple (57)",
+          "FreshApple (58)"
+        ],
+        "kind": "series",
+        "cosine": 0.920301,
+        "ranks": [
+          1,
+          5
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (58)",
+          "FreshApple (59)"
+        ],
+        "kind": "series",
+        "cosine": 0.962926,
+        "ranks": [
+          1,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (59)",
+          "FreshApple (60)"
+        ],
+        "kind": "series",
+        "cosine": 0.967481,
+        "ranks": [
+          1,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (60)",
+          "FreshApple (61)"
+        ],
+        "kind": "series",
+        "cosine": 0.973045,
+        "ranks": [
+          1,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (61)",
+          "FreshApple (62)"
+        ],
+        "kind": "series",
+        "cosine": 0.983285,
+        "ranks": [
+          1,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (62)",
+          "FreshApple (63)"
+        ],
+        "kind": "series",
+        "cosine": 0.974278,
+        "ranks": [
+          3,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (63)",
+          "FreshApple (64)"
+        ],
+        "kind": "series",
+        "cosine": 0.967296,
+        "ranks": [
+          2,
+          4
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (64)",
+          "FreshApple (65)"
+        ],
+        "kind": "series",
+        "cosine": 0.981692,
+        "ranks": [
+          2,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (65)",
+          "FreshApple (66)"
+        ],
+        "kind": "series",
+        "cosine": 0.961513,
+        "ranks": [
+          5,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "RottenPomegranate (125)",
+          "RottenPomegranate (126)"
+        ],
+        "kind": "positive",
+        "cosine": 0.98743,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshBanana (21)",
+          "FreshBanana (26)"
+        ],
+        "kind": "positive",
+        "cosine": 0.997926,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (163)",
+          "FreshOrange (58)"
+        ],
+        "kind": "positive",
+        "cosine": 0.992646,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (164)",
+          "FreshOrange (59)"
+        ],
+        "kind": "positive",
+        "cosine": 0.96947,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (165)",
+          "FreshOrange (60)"
+        ],
+        "kind": "positive",
+        "cosine": 0.988934,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (166)",
+          "FreshOrange (61)"
+        ],
+        "kind": "positive",
+        "cosine": 0.996787,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "RottenStrawberry (126)",
+          "RottenStrawberry (128)"
+        ],
+        "kind": "positive",
+        "cosine": 0.827994,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (76)",
+          "FreshApple (77)"
+        ],
+        "kind": "series",
+        "cosine": 0.860862,
+        "ranks": [
+          2,
+          18
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (77)",
+          "FreshApple (78)"
+        ],
+        "kind": "series",
+        "cosine": 0.88008,
+        "ranks": [
+          10,
+          9
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (78)",
+          "FreshApple (79)"
+        ],
+        "kind": "series",
+        "cosine": 0.906825,
+        "ranks": [
+          6,
+          5
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (79)",
+          "FreshApple (80)"
+        ],
+        "kind": "series",
+        "cosine": 0.96343,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (80)",
+          "FreshApple (81)"
+        ],
+        "kind": "series",
+        "cosine": 0.952044,
+        "ranks": [
+          2,
+          4
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (81)",
+          "FreshApple (82)"
+        ],
+        "kind": "series",
+        "cosine": 0.934471,
+        "ranks": [
+          5,
+          3
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (82)",
+          "FreshApple (83)"
+        ],
+        "kind": "series",
+        "cosine": 0.94038,
+        "ranks": [
+          1,
+          5
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (83)",
+          "FreshApple (84)"
+        ],
+        "kind": "series",
+        "cosine": 0.913783,
+        "ranks": [
+          7,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (84)",
+          "FreshApple (85)"
+        ],
+        "kind": "series",
+        "cosine": 0.90012,
+        "ranks": [
+          4,
+          7
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (196)",
+          "FreshOrange (23)"
+        ],
+        "kind": "positive",
+        "cosine": 0.988009,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshStrawberry (1)",
+          "FreshStrawberry (48)"
+        ],
+        "kind": "positive",
+        "cosine": 0.989681,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "RottenBanana (134)",
+          "RottenBanana (75)"
+        ],
+        "kind": "positive",
+        "cosine": 0.900294,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshJujube (18)",
+          "RottenPomegranate (41)"
+        ],
+        "kind": "negative",
+        "cosine": 0.357027,
+        "ranks": [
+          59,
+          13
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshBanana (6)",
+          "RottenBanana (105)"
+        ],
+        "kind": "negative",
+        "cosine": 0.554647,
+        "ranks": [
+          6,
+          6
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshJujube (107)",
+          "RottenJujube (48)"
+        ],
+        "kind": "negative",
+        "cosine": 0.369927,
+        "ranks": [
+          47,
+          28
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshJujube (14)",
+          "RottenJujube (103)"
+        ],
+        "kind": "negative",
+        "cosine": 0.631685,
+        "ranks": [
+          7,
+          9
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshJujube (3)",
+          "RottenJujube (98)"
+        ],
+        "kind": "negative",
+        "cosine": 0.720939,
+        "ranks": [
+          7,
+          6
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshJujube (33)",
+          "RottenJujube (91)"
+        ],
+        "kind": "negative",
+        "cosine": 0.739663,
+        "ranks": [
+          5,
+          5
+        ],
+        "top10": true
+      }
+    ]
+  },
+  "full": {
+    "extract_s": 33.26793378700677,
+    "cached": 0,
+    "cosine_s": 0.000258718995610252,
+    "controls": [
+      {
+        "pair": [
+          "FreshApple (66)",
+          "FreshApple (67)"
+        ],
+        "kind": "positive",
+        "cosine": 0.990562,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (85)",
+          "FreshApple (86)"
+        ],
+        "kind": "positive",
+        "cosine": 0.980369,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (37)",
+          "FreshApple (42)"
+        ],
+        "kind": "negative",
+        "cosine": 0.727653,
+        "ranks": [
+          16,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (56)",
+          "FreshApple (57)"
+        ],
+        "kind": "negative",
+        "cosine": 0.661536,
+        "ranks": [
+          24,
+          26
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshApple (67)",
+          "FreshApple (68)"
+        ],
+        "kind": "negative",
+        "cosine": 0.681167,
+        "ranks": [
+          26,
+          21
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshApple (57)",
+          "FreshApple (58)"
+        ],
+        "kind": "series",
+        "cosine": 0.782103,
+        "ranks": [
+          17,
+          6
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (58)",
+          "FreshApple (59)"
+        ],
+        "kind": "series",
+        "cosine": 0.793615,
+        "ranks": [
+          4,
+          22
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (59)",
+          "FreshApple (60)"
+        ],
+        "kind": "series",
+        "cosine": 0.883452,
+        "ranks": [
+          10,
+          4
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (60)",
+          "FreshApple (61)"
+        ],
+        "kind": "series",
+        "cosine": 0.881087,
+        "ranks": [
+          6,
+          12
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (61)",
+          "FreshApple (62)"
+        ],
+        "kind": "series",
+        "cosine": 0.983444,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (62)",
+          "FreshApple (63)"
+        ],
+        "kind": "series",
+        "cosine": 0.970245,
+        "ranks": [
+          3,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (63)",
+          "FreshApple (64)"
+        ],
+        "kind": "series",
+        "cosine": 0.965469,
+        "ranks": [
+          2,
+          3
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (64)",
+          "FreshApple (65)"
+        ],
+        "kind": "series",
+        "cosine": 0.978794,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (65)",
+          "FreshApple (66)"
+        ],
+        "kind": "series",
+        "cosine": 0.954691,
+        "ranks": [
+          3,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "RottenPomegranate (125)",
+          "RottenPomegranate (126)"
+        ],
+        "kind": "positive",
+        "cosine": 0.989688,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshBanana (21)",
+          "FreshBanana (26)"
+        ],
+        "kind": "positive",
+        "cosine": 0.998794,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (163)",
+          "FreshOrange (58)"
+        ],
+        "kind": "positive",
+        "cosine": 0.981163,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (164)",
+          "FreshOrange (59)"
+        ],
+        "kind": "positive",
+        "cosine": 0.954369,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (165)",
+          "FreshOrange (60)"
+        ],
+        "kind": "positive",
+        "cosine": 0.97933,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (166)",
+          "FreshOrange (61)"
+        ],
+        "kind": "positive",
+        "cosine": 0.999065,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "RottenStrawberry (126)",
+          "RottenStrawberry (128)"
+        ],
+        "kind": "positive",
+        "cosine": 0.830846,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (76)",
+          "FreshApple (77)"
+        ],
+        "kind": "series",
+        "cosine": 0.867745,
+        "ranks": [
+          6,
+          4
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (77)",
+          "FreshApple (78)"
+        ],
+        "kind": "series",
+        "cosine": 0.862437,
+        "ranks": [
+          6,
+          8
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (78)",
+          "FreshApple (79)"
+        ],
+        "kind": "series",
+        "cosine": 0.893195,
+        "ranks": [
+          3,
+          4
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (79)",
+          "FreshApple (80)"
+        ],
+        "kind": "series",
+        "cosine": 0.94502,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (80)",
+          "FreshApple (81)"
+        ],
+        "kind": "series",
+        "cosine": 0.94099,
+        "ranks": [
+          2,
+          5
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (81)",
+          "FreshApple (82)"
+        ],
+        "kind": "series",
+        "cosine": 0.94861,
+        "ranks": [
+          4,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (82)",
+          "FreshApple (83)"
+        ],
+        "kind": "series",
+        "cosine": 0.944925,
+        "ranks": [
+          2,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (83)",
+          "FreshApple (84)"
+        ],
+        "kind": "series",
+        "cosine": 0.907653,
+        "ranks": [
+          6,
+          2
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshApple (84)",
+          "FreshApple (85)"
+        ],
+        "kind": "series",
+        "cosine": 0.885605,
+        "ranks": [
+          6,
+          7
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshOrange (196)",
+          "FreshOrange (23)"
+        ],
+        "kind": "positive",
+        "cosine": 0.993352,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshStrawberry (1)",
+          "FreshStrawberry (48)"
+        ],
+        "kind": "positive",
+        "cosine": 0.99431,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "RottenBanana (134)",
+          "RottenBanana (75)"
+        ],
+        "kind": "positive",
+        "cosine": 0.929395,
+        "ranks": [
+          1,
+          1
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshJujube (18)",
+          "RottenPomegranate (41)"
+        ],
+        "kind": "negative",
+        "cosine": 0.3484,
+        "ranks": [
+          62,
+          14
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshBanana (6)",
+          "RottenBanana (105)"
+        ],
+        "kind": "negative",
+        "cosine": 0.70112,
+        "ranks": [
+          4,
+          5
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshJujube (107)",
+          "RottenJujube (48)"
+        ],
+        "kind": "negative",
+        "cosine": 0.394773,
+        "ranks": [
+          46,
+          17
+        ],
+        "top10": false
+      },
+      {
+        "pair": [
+          "FreshJujube (14)",
+          "RottenJujube (103)"
+        ],
+        "kind": "negative",
+        "cosine": 0.673786,
+        "ranks": [
+          7,
+          6
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshJujube (3)",
+          "RottenJujube (98)"
+        ],
+        "kind": "negative",
+        "cosine": 0.617806,
+        "ranks": [
+          9,
+          4
+        ],
+        "top10": true
+      },
+      {
+        "pair": [
+          "FreshJujube (33)",
+          "RottenJujube (91)"
+        ],
+        "kind": "negative",
+        "cosine": 0.614614,
+        "ranks": [
+          7,
+          7
+        ],
+        "top10": true
+      }
+    ]
+  },
+  "peak_rss_kib": 927388
+}
