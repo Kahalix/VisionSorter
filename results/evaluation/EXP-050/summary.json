@@ -1,0 +1,72 @@
+{
+  "id": "EXP-050",
+  "manifest_sha256": "c76be833fac690e39d0675fef8ac26dd8a2c232546346c5bd04503291ce667f2",
+  "control": "EXP-049",
+  "model_id": "EXP-037",
+  "threshold": 0.8977590203285217,
+  "groups": {
+    "public_known": {
+      "photos": 479,
+      "specimens_or_groups": 416,
+      "valid": 479,
+      "faults": 0,
+      "accepted": 465,
+      "rejected": 14,
+      "bins": {
+        "A": 231,
+        "B": 14,
+        "C": 234
+      },
+      "bin_percent": {
+        "A": 48.225469728601254,
+        "B": 2.922755741127349,
+        "C": 48.8517745302714
+      },
+      "FRR_percent": 2.922755741127349,
+      "labelled": 479,
+      "correct": 473,
+      "top1_percent": 98.74739039665971
+    },
+    "phone_known": {
+      "photos": 12,
+      "specimens_or_groups": 4,
+      "valid": 12,
+      "faults": 0,
+      "accepted": 7,
+      "rejected": 5,
+      "bins": {
+        "A": 3,
+        "B": 5,
+        "C": 4
+      },
+      "bin_percent": {
+        "A": 25.0,
+        "B": 41.666666666666664,
+        "C": 33.333333333333336
+      },
+      "FRR_percent": 41.666666666666664,
+      "labelled": 9,
+      "correct": 0,
+      "top1_percent": 0.0
+    },
+    "phone_ood": {
+      "photos": 32,
+      "specimens_or_groups": 14,
+      "valid": 32,
+      "faults": 0,
+      "accepted": 21,
+      "rejected": 11,
+      "bins": {
+        "A": 9,
+        "B": 11,
+        "C": 12
+      },
+      "bin_percent": {
+        "A": 28.125,
+        "B": 34.375,
+        "C": 37.5
+      },
+      "URR_percent": 34.375
+    }
+  }
+}

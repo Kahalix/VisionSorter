@@ -1,0 +1,52 @@
+{
+  "id": "EXP-044",
+  "variant": "B2",
+  "best": {
+    "epoch": 6,
+    "train_loss": 0.040836275212250035,
+    "train_accuracy": 0.9838926174496644,
+    "train_macro_f1": 0.9838637128497444,
+    "train_seconds": 12.663336328987498,
+    "train_data_s": 2.9728881020855624,
+    "train_model_s": 9.685914162895642,
+    "val_loss": 0.08455437032026113,
+    "val_accuracy": 0.9770354906054279,
+    "val_macro_f1": 0.9769642014784797,
+    "val_seconds": 2.3336347519943956,
+    "save_s": 0.01189057098235935,
+    "elapsed_s": 15.013616211974295,
+    "cpu_s": 59.50671648599996,
+    "peak_rss_kib": 1152444,
+    "pswpin": 3,
+    "pswpout": 0
+  },
+  "epochs": 9,
+  "train_samples": 2235,
+  "validation_samples": 479,
+  "seed": 2026,
+  "max_epochs": 12,
+  "patience": 3,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "threads": 4,
+  "batch_size": 16,
+  "workers": 0,
+  "cached_resized_rgb": true,
+  "trainable": 607248,
+  "group_lrs": [
+    0.001
+  ],
+  "quarter_turns": true,
+  "brightness_contrast": 0.05,
+  "torch": "2.16.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "sklearn": "1.10.0",
+  "checkpoint": "models/EXP-044/best.pth",
+  "sha256": "66028942320c56e2f8ffc6f931bf2b0f448870123a2ab5edb745355b0569b9eb",
+  "source_sha256": {
+    "train.py": "1c962087d1bb70c80ccd4e606c5692adb0e11552b1698ceae24dd763650a6eeb",
+    "evaluate.py": "9f7b6a743bd49ba328168608614025b0e173e17661c487e58f7087cf06595819",
+    "dataset.py": "22c973e7ddc72249f5ed66555d7ccbb538171671d94917cef8fb2a8d914d77b2"
+  }
+}

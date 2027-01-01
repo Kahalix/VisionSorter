@@ -1,0 +1,43 @@
+{
+  "torch": "2.16.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "weights": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+  "seed": 42,
+  "variant": "A",
+  "threads": 4,
+  "workers": 0,
+  "batch_size": 16,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "parameters": 1534256,
+  "trainable": 607248,
+  "frozen": 927008,
+  "warmup_samples": 32,
+  "measured_samples": 128,
+  "last_loss": 1.4324792623519897,
+  "input_shape": [
+    16,
+    3,
+    224,
+    224
+  ],
+  "output_classes": 16,
+  "state_checked": false,
+  "elapsed_s": 8.762259669994819,
+  "data_s": 8.19237671798328,
+  "model_s": 0.5698717280320125,
+  "cpu_s": 14.730641277999998,
+  "images_per_s": 14.60810393902372,
+  "ms_per_image": 68.45515367183452,
+  "peak_rss_kib": 546148,
+  "system_swap_pages": {
+    "pswpin": 324,
+    "pswpout": 0
+  },
+  "id": "EXP-026",
+  "source_sha256": {
+    "train.py": "ac450e9ff0a8ee6fa73200d036d3ba72f86522fb3890761a88f525dc4a964c17",
+    "dataset.py": "e639a1260c45c9307ffc553082814211b5a2fb5d617b51037d45415023e31870"
+  }
+}

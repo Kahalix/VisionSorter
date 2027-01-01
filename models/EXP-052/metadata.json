@@ -1,0 +1,39 @@
+{
+  "id": "EXP-052",
+  "variant": "D",
+  "split_id": "ed6892e7d4104b0c940d1356469f11d7c35cdad5cdc04c3b63a1eb4533b27a48",
+  "class_order": [
+    "FreshApple",
+    "FreshBanana",
+    "FreshGrape",
+    "FreshGuava",
+    "FreshJujube",
+    "FreshOrange",
+    "FreshPomegranate",
+    "FreshStrawberry",
+    "RottenApple",
+    "RottenBanana",
+    "RottenGrape",
+    "RottenGuava",
+    "RottenJujube",
+    "RottenOrange",
+    "RottenPomegranate",
+    "RottenStrawberry"
+  ],
+  "model": "MobileNetV3 Small",
+  "weights": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+  "sha256": "4c9718a654dc4ea599d3e8fdc97b02eb09492cb2db3bf24063fcef0d364da666",
+  "best_epoch": 5,
+  "input": "EXIF, RGB, bilinear fit, centered gray 128, NCHW float32 / 255",
+  "size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}
