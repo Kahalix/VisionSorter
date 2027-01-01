@@ -6,21 +6,23 @@ EdgeAI-VisionSorter to projekt sortownika taśmowego, który będzie rozdzielać
 
 ## Stan projektu
 
-Dostępne są [raport EDA](results/eda/README.md), zamrożony podział danych i wynik klasyfikatora większościowego. Trening modelu i próby sprzętowe są planowane.
+Modelem referencyjnym jest **MobileNetV3 Small C w formacie PyTorch FP32**. Na [ustalonym zbiorze testowym](results/evaluation/README.md#test-results) model poprawnie sklasyfikował 473 z 479 zdjęć (98,75%) przed zastosowaniem progu pewności. Na [zdjęciach z telefonu](results/evaluation/README.md#generalization-to-phone-images) rozpoznał gatunek na 3 z 12 ujęć znanych owoców i odrzucił 11 z 32 zdjęć obiektów spoza obsługiwanych klas (OOD). Skuteczność w warunkach stanowiska z kamerą OV3660 wymaga osobnego pomiaru.
 
-Pierwszym celem jest klasyfikacja pliku JPEG na Raspberry Pi bez dostępu do internetu. Plan obejmuje dostrojenie MobileNet V3 Small w PyTorch na PC, eksport do ONNX i porównanie inferencji FP32 oraz INT8 na CPU. Pierwsze testy taśmy obejmą jabłka, banany i pomarańcze.
+Pierwszym celem jest klasyfikacja pliku JPEG na Raspberry Pi bez dostępu do internetu. Dalsze prace obejmują eksport MobileNetV3 Small do ONNX i porównanie inferencji FP32 oraz INT8 na CPU. Pierwsze testy taśmy obejmą jabłka, banany i pomarańcze.
 
 ## Jak będzie działać sortowanie
 
 W każdym cyklu Stop & Go sterownik STM32F411 zatrzyma taśmę z jednym owocem pod kamerą. ESP32-S3 prześle zdjęcie JPEG z kamery OV3660 do Pi. Pi uruchomi model w ONNX Runtime i wybierze pojemnik. STM32F411 ustawi rynnę przed ponownym uruchomieniem taśmy.
 
+[Reguła sortowania według pewności (POL1)](vision/policy.py) wykorzystuje najwyższy wynik Softmax spośród 16 klas. [Próg FP32](models/EXP-037/metadata.json) wybrano na zbiorze walidacyjnym. Odrzucane są tylko wyniki ściśle poniżej progu (`confidence < threshold`).
+
 | Pojemnik | Reguła wyboru |
 |---|---|
-| A | Model uzna owoc za świeży, a pewność wyniku osiągnie lub przekroczy próg. |
+| A | Zaakceptowana klasa Fresh (`OK`, owoc świeży). |
 | B | Pewność wyniku spadnie poniżej progu (`UNKNOWN`). Operator oceni owoc ręcznie. |
-| C | Model uzna owoc za zepsuty, a pewność wyniku osiągnie lub przekroczy próg. |
+| C | Zaakceptowana klasa Rotten (`BAD`, owoc zepsuty). |
 
-Próg pewności zostanie dobrany na zbiorze walidacyjnym. Błąd wykonania zdjęcia, komunikacji lub inferencji (`FAULT`) zatrzyma cykl bez przypisania pojemnika.
+Błąd wykonania zdjęcia, komunikacji lub inferencji (`FAULT`) zatrzyma cykl bez przypisania pojemnika.
 
 Model może z dużą pewnością błędnie rozpoznać obcy przedmiot. Jedno zdjęcie nie wystarcza do oceny, czy owoc nadaje się do spożycia.
 
@@ -28,7 +30,7 @@ Model może z dużą pewnością błędnie rozpoznać obcy przedmiot. Jedno zdj�
 
 Projekt wykorzystuje oryginalne zdjęcia ze zbioru [Fresh and Rotten Fruits Dataset for Machine-Based Evaluation of Fruit Quality](https://data.mendeley.com/datasets/bdd69gyhv8/1), wersja 1. Autorzy to Nusrat Sultana, Musfika Jahan i Mohammad Shorif Uddin (2022). Zbiór jest dostępny na licencji [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Zbiór obejmuje osiem rodzajów owoców (jabłko, banan, pomarańcza, winogrono, gujawa, jujuba, granat i truskawka) w dwóch stanach (świeży i zepsuty). Według [tabeli 1 w publikacji](https://doi.org/10.1016/j.dib.2022.108552) na każdą z 16 klas przypada 200 oryginałów, łącznie 3200 zdjęć. Gotowe augmentacje autorów pominięto. Losowe przekształcenia będą stosowane wyłącznie do zdjęć treningowych.
+Zbiór obejmuje osiem rodzajów owoców (jabłko, banan, pomarańcza, winogrono, gujawa, jujuba, granat i truskawka) w dwóch stanach (świeży i zepsuty). Według [tabeli 1 w publikacji](https://doi.org/10.1016/j.dib.2022.108552) na każdą z 16 klas przypada 200 oryginałów, łącznie 3200 zdjęć. Pominięto dostarczone ze zbiorem obrazy po augmentacji. Losowe przekształcenia są stosowane wyłącznie do zdjęć treningowych.
 
 Zobacz [dziennik decyzji projektowych po angielsku](DECISIONS.md) oraz [deklarację wykorzystania AI](AI_USAGE.md).
 
@@ -46,11 +48,19 @@ python3 -m ml.baseline
 
 [Klasyfikator większościowy](results/baseline/EXP-023.json) zawsze przewiduje klasę `FreshApple`. W zbiorze treningowym 15 klas liczy po 140 zdjęć. Remis rozstrzyga najniższy indeks klasy. Zarówno na walidacji, jak i na teście wynik dla 16 klas wynosi **6,263% accuracy** i **0,007367 macro-F1**.
 
+## Wejście modelu na PC
+
+[Moduł danych PyTorch](ml/data/dataset.py) sprawdza zamrożony manifest i wczytuje każde zdjęcie na żądanie. Indeksy klas zachowują [kolejność z baseline](results/baseline/EXP-023.json). Po korekcie orientacji EXIF obraz RGB jest skalowany proporcjonalnie z interpolacją biliniową do granic 224 × 224. Szare dopełnienie (128 w każdym kanale) centruje kadr. Nadmiarowy piksel trafia na prawą stronę lub na dół. Wynikiem jest tensor float32 w układzie CHW z normalizacją ImageNet.
+
+Wariant C dostraja ostatnie trzy moduły ekstraktora i klasyfikator. Trening, walidacja i inferencja korzystają z deterministycznego preprocessingu A. W [porównaniu strategii](results/evaluation/README.md#training-strategy-comparison) C uzyskał średnie macro-F1 równe 0,9854 dla trzech wartości ziarna losowego. [Próg pewności](results/evaluation/README.md#confidence-threshold-selection) wybrano wyłącznie na walidacji.
+
+[Raport ewaluacji](results/evaluation/README.md) zawiera [analizę dziesięciu przypadków](results/evaluation/README.md#error-analysis), wyniki prób OOD i [instrukcję odtworzenia oceny](results/evaluation/README.md#reproducing-the-evaluation). Wagi i prywatne zdjęcia pozostają poza publicznym repozytorium. Zapisane wyniki można sprawdzić bez tych plików.
+
 ## Kontrola oryginałów na PC
 
 Poza repozytorium należy rozpakować tylko oryginalne zdjęcia. Katalog z 16 folderami klas wskazuje argument `--data-dir`, a w razie jego braku zmienna `DATASET_ROOT`. Domyślna ścieżka `../datasets/sultana-2022/raw/Original Image/` jest względna wobec katalogu głównego projektu.
 
-Polecenie `python3 -m ml.data.split` odtwarza podział z oryginałów i [zaakceptowanych powiązań](data/group_links.csv) z ziarnem 42, po czym sprawdza manifest i listę wykluczeń. Weryfikacja podziału i baseline działają bez SIFT, DINOv2 i pamięci podręcznej obrazów.
+Polecenie `python3 -m ml.data.split` odtwarza podział z oryginałów i [zaakceptowanych powiązań](data/group_links.csv) z ziarnem losowym równym 42, po czym sprawdza manifest i listę wykluczeń. Weryfikacja podziału i baseline działają bez SIFT, DINOv2 i pamięci podręcznej obrazów.
 
 Do analizy zdjęć potrzebne jest środowisko wirtualne. W PyCharm należy wybrać ten sam interpreter `.venv/bin/python` i moduł `ml.prepare`.
 

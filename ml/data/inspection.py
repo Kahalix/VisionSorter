@@ -1,4 +1,4 @@
-"""Read original images and screen pairs without inferring specimen IDs."""
+"""Inspect image metadata and screen for duplicate or similar images."""
 
 import hashlib
 from collections import Counter

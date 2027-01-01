@@ -1,1 +1,1 @@
-"""Optional image similarity checks for manual review."""
+"""Optional image similarity checks for manual inspection."""

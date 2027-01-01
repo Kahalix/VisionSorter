@@ -1,0 +1,50 @@
+{
+  "id": "EXP-056",
+  "model_id": "EXP-054",
+  "manifest_sha256": "c76be833fac690e39d0675fef8ac26dd8a2c232546346c5bd04503291ce667f2",
+  "threshold": 0.9905145168304443,
+  "threshold_source": "EXP-055",
+  "groups": {
+    "phone_known": {
+      "photos": 12,
+      "specimens_or_groups": 4,
+      "valid": 12,
+      "faults": 0,
+      "accepted": 5,
+      "rejected": 7,
+      "bins": {
+        "A": 2,
+        "B": 7,
+        "C": 3
+      },
+      "bin_percent": {
+        "A": 16.666666666666668,
+        "B": 58.333333333333336,
+        "C": 25.0
+      },
+      "FRR_percent": 58.333333333333336,
+      "labelled": 9,
+      "correct": 0,
+      "top1_percent": 0.0
+    },
+    "phone_ood": {
+      "photos": 32,
+      "specimens_or_groups": 14,
+      "valid": 32,
+      "faults": 0,
+      "accepted": 10,
+      "rejected": 22,
+      "bins": {
+        "A": 6,
+        "B": 22,
+        "C": 4
+      },
+      "bin_percent": {
+        "A": 18.75,
+        "B": 68.75,
+        "C": 12.5
+      },
+      "URR_percent": 68.75
+    }
+  }
+}

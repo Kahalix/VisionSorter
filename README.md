@@ -6,21 +6,23 @@ EdgeAI-VisionSorter is a design for a conveyor that sorts fruit by visible signs
 
 ## Current status
 
-The [EDA report](results/eda/README.md), frozen split and majority-class baseline are available. Model training and hardware trials are planned.
+The reference model is **MobileNetV3 Small C in PyTorch FP32**. It classified 473 of 479 images correctly (98.75%) before applying the confidence threshold on the [fixed test set](results/evaluation/README.md#test-results). On [phone images](results/evaluation/README.md#generalization-to-phone-images), it identified the species in 3 of 12 known fruit views and rejected 11 of 32 out-of-distribution (OOD) images. Performance with the OV3660 camera still requires independent measurement.
 
-The first goal is offline JPEG classification on the Raspberry Pi. The plan is to fine-tune MobileNet V3 Small in PyTorch on a PC, export it to ONNX and compare FP32 and INT8 inference on the CPU. Initial conveyor tests will use apples, bananas and oranges.
+The first goal is offline JPEG classification on the Raspberry Pi. The next deployment steps are to export MobileNetV3 Small to ONNX and compare FP32 and INT8 inference on the CPU. Initial conveyor tests will use apples, bananas and oranges.
 
 ## How sorting will work
 
 In each Stop & Go cycle, the STM32F411 will stop the conveyor with one fruit under the camera. The ESP32-S3 will send a JPEG from the OV3660 camera to the Pi. The Pi will run the model with ONNX Runtime and select a bin. The STM32F411 will position the chute before restarting the belt.
 
+The [confidence-based sorting policy (POL1)](vision/policy.py) uses the highest Softmax score across all 16 classes. The [FP32 threshold](models/EXP-037/metadata.json) was selected on the validation set. Only scores strictly below it are rejected (`confidence < threshold`).
+
 | Bin | Routing rule |
 |---|---|
-| A | The model predicts fresh fruit with confidence at or above the threshold. |
+| A | Accepted Fresh prediction (`OK`). |
 | B | Confidence falls below the threshold (`UNKNOWN`). The operator checks the fruit manually. |
-| C | The model predicts rotten fruit with confidence at or above the threshold. |
+| C | Accepted Rotten prediction (`BAD`). |
 
-The confidence threshold will be selected on the validation set. A capture, communication or inference failure (`FAULT`) will stop the cycle without assigning a bin.
+A capture, communication or inference failure (`FAULT`) will stop the cycle without assigning a bin.
 
 The model may confidently misclassify unfamiliar objects. A single photo cannot establish whether a fruit is safe to eat.
 
@@ -28,7 +30,7 @@ The model may confidently misclassify unfamiliar objects. A single photo cannot 
 
 The project uses original photos from [Fresh and Rotten Fruits Dataset for Machine-Based Evaluation of Fruit Quality](https://data.mendeley.com/datasets/bdd69gyhv8/1), version 1, by Nusrat Sultana, Musfika Jahan and Mohammad Shorif Uddin (2022), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The dataset covers eight fruit types (apple, banana, orange, grape, guava, jujube, pomegranate and strawberry) in two conditions (fresh and rotten). [Table 1 in the paper](https://doi.org/10.1016/j.dib.2022.108552) reports 200 originals per class across 16 classes, or 3,200 images in total. The supplied augmentations are excluded. Only training images will receive random transformations.
+The dataset covers eight fruit types (apple, banana, orange, grape, guava, jujube, pomegranate and strawberry) in two conditions (fresh and rotten). [Table 1 in the paper](https://doi.org/10.1016/j.dib.2022.108552) reports 200 originals per class across 16 classes, or 3,200 images in total. The supplied augmentations are excluded. Random transformations apply only to training images.
 
 See the [design decisions](DECISIONS.md) and [AI usage statement in Polish](AI_USAGE.md).
 
@@ -45,6 +47,14 @@ python3 -m ml.baseline
 ```
 
 The [majority-class baseline](results/baseline/EXP-023.json) always predicts `FreshApple`, the class with the lowest index among 15 classes tied at 140 training images. Validation and test each scored **6.263% accuracy** and **0.007367 macro-F1** across 16 classes.
+
+## Model input on PC
+
+The [PyTorch dataset](ml/data/dataset.py) checks the frozen manifest and loads each photo on demand. Class indices follow the [baseline order](results/baseline/EXP-023.json). After EXIF orientation correction, the RGB image is scaled proportionally to fit 224 × 224 using bilinear interpolation. Gray padding (128 per channel) centers the frame, with any extra pixel on the right or bottom. The output is a float32 tensor in CHW order with ImageNet normalization.
+
+Variant C fine-tunes the last three feature modules and the classifier. Training, validation and inference use deterministic preprocessing A. In the [strategy comparison](results/evaluation/README.md#training-strategy-comparison), C achieved a mean validation macro-F1 of 0.9854 across three seeds. [Threshold selection](results/evaluation/README.md#confidence-threshold-selection) used validation only.
+
+The [evaluation report](results/evaluation/README.md) includes [ten inspection cases](results/evaluation/README.md#error-analysis), OOD results and [instructions for reproducing the evaluation](results/evaluation/README.md#reproducing-the-evaluation). Historical weights and private photos are excluded from the public repository. Archived results can be checked without these files.
 
 ## Inspect the originals on PC
 

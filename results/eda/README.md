@@ -47,7 +47,7 @@ The initial screening covered all 5,118,400 unordered pairs. Each flagged pair a
 
 All exact copies are in FreshOrange. The filename numbers are 62/167, 63/168, 27/77, 65/78, 66/79, 74/87 and 75/88. There are 3,193 distinct files and as many distinct decoded images. The pixel check catches metadata-only differences. All source files remain on disk. The split excludes the higher number in each identical pair.
 
-The 64-bit perceptual hash (pHash) compares the lowest 8 × 8 orthonormal DCT coefficients of a 32 × 32 grayscale thumbnail to their median. Pairs with a Hamming distance of six bits or less qualified for review. The cutoff has no calibrated error rate. The 16 cross-class matches showed similar silhouettes and plain backgrounds without clear evidence of conflicting labels.
+The 64-bit perceptual hash (pHash) compares the lowest 8 × 8 orthonormal DCT coefficients of a 32 × 32 grayscale thumbnail to their median. Pairs with a Hamming distance of six bits or less qualified for manual inspection. The cutoff has no calibrated error rate. The 16 cross-class matches showed similar silhouettes and plain backgrounds without clear evidence of conflicting labels.
 
 ![Read each row as two pairs. The right caption in each pair gives Hamming distance.](pairs.jpg)
 
@@ -91,13 +91,13 @@ Each pair appears under the first applicable description. A strong SIFT match sa
 | Capture time alone | 1,525 |
 | **Total** | **4,845** |
 
-Two of the 310 additional pairs were counted as cross-class pairs, leaving 308 in the DINOv2 row. Manual review rejected all 39 cross-class matches.
+Two of the 310 additional pairs were counted as cross-class pairs, leaving 308 in the DINOv2 row. Manual inspection rejected all 39 cross-class matches.
 
 Different crops and arrangements can share recognizable scars, dried stems or damaged skin. A group can connect overlapping sets of fruit through intermediate views. Keeping these views together reduces the chance of testing on specimens seen during training.
 
 **Automatic merges.** Both Jujube classes were excluded because SIFT can match stains on the paper. For other classes, eligible pairs required strong SIFT matches and mutual DINOv2 top-10 support. Cross-class pairs and the graph bridges listed above were excluded. The algorithm processed eligible pairs in descending order of inlier count, inlier fraction and area, breaking ties by file path. Every pair across the two groups had to qualify (complete linkage). Rejected, uncertain and explicitly unreviewed pairs blocked automatic merging.
 
-**Random check.** Of 322 proposed merges, 43 shared groups with a separate audit. Manual review confirmed all 28 proposals sampled without replacement from the remaining 279 (seed 42, sorted path pairs). This sample cannot establish perfect precision.
+**Random check.** Of 322 proposed merges, 43 shared groups with a separate audit. Manual inspection confirmed all 28 proposals sampled without replacement from the remaining 279 (seed 42, sorted path pairs). This sample cannot establish perfect precision.
 
 **Separate audit.** A sample of 72 pairs covered eight fruit types, three cosine similarity tertiles and three sources (existing candidates, additional DINOv2 pairs and pairs outside both sets). The table covers 48 pairs that crossed a provisional split boundary after excluding time-only matches and groups used to develop the rule. Only one was a proposed automatic merge. The sample cannot estimate global recall.
 
@@ -112,15 +112,15 @@ Different crops and arrangements can share recognizable scars, dried stems or da
 
 ## Frozen assignment
 
-Complete linkage can miss a recurring fruit when other fruit is added or rotated. A [cross-partition audit](../../experiments.csv) found 300 strong SIFT matches in a provisional split. The final AI-assisted visual review considered distinct groups regardless of partition. It included pairs with at least 40 inliers and groups with repeated matches supported by DINOv2. The 40-point cutoff only guided inspection. Of 35 group pairs examined in this review, 33 showed convincing overlap. Two RottenJujube pairs matched the paper.
+Complete linkage can miss a recurring fruit when other fruit is added or rotated. A [cross-partition audit](../../experiments.csv) found 300 strong SIFT matches in a provisional split. The final AI-assisted image inspection considered distinct groups regardless of partition. It included pairs with at least 40 inliers and groups with repeated matches supported by DINOv2. The 40-point cutoff only guided inspection. Of 35 group pairs examined in this inspection, 33 showed convincing overlap. Two RottenJujube pairs matched the paper.
 
 The [accepted links](../../data/group_links.csv) record 398 visually reviewed pairs and 190 automatic merges. The table breaks down the reviewed pairs by source.
 
 | Source | Links |
 |---|---:|
-| Manual review, including explicit group confirmations | 242 |
+| Manual inspection, including explicit group confirmations | 242 |
 | AI-assisted visual assessments | 84 |
-| Previously automatic links verified by AI-assisted visual review | 72 |
+| Previously automatic links verified by AI-assisted image inspection | 72 |
 | Automatic complete-link merges | 190 |
 
 The [final allocation](../../data/split.csv) reduced 2,797 reviewed groups to 2,607, including 2,282 singletons. The largest group contains 41 RottenStrawberry training images. Group IDs use the file SHA-256 of the lexicographically first retained path. Within each class, the allocation algorithm shuffled groups with seed 42 and assigned larger groups first. Each partition with enough space had a selection probability proportional to its remaining capacity. Group integrity took priority over the 70/15/15 targets.
